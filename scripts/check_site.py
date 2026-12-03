@@ -1,8 +1,9 @@
 """Check the rendered SRA guide before it is published to GitHub Pages."""
 
 from html.parser import HTMLParser
+import os
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 
 BOOK = Path(__file__).resolve().parents[1] / "book"
@@ -15,11 +16,18 @@ class PageLinks(HTMLParser):
     def __init__(self):
         super().__init__()
         self.urls = []
+        self.language = None
+        self.translations = set()
 
     def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "html":
+            self.language = attrs.get("lang")
+        if tag == "a" and attrs.get("hreflang"):
+            self.translations.add((attrs["hreflang"], attrs.get("href")))
         attribute = {"a": "href", "img": "src", "script": "src", "link": "href"}.get(tag)
         if attribute:
-            url = dict(attrs).get(attribute)
+            url = attrs.get(attribute)
             if url:
                 self.urls.append(url)
 
@@ -43,23 +51,43 @@ def link_error(page, url):
     return None
 
 
+def articles(edition):
+    return {
+        source.relative_to(edition)
+        for source in (edition / "content").rglob("*.qmd")
+        if not any(part.startswith("_") for part in source.relative_to(edition).parts)
+    }
+
+
 def main():
     if not (SITE / "index.html").is_file():
         raise SystemExit("找不到 book/_book/index.html。请先运行 quarto render book --to html。")
 
     errors = set()
-    for source in (BOOK / "content").rglob("*.qmd"):
-        if any(part.startswith("_") for part in source.relative_to(BOOK).parts):
-            continue  # Quarto uses underscore-prefixed files for partials.
-        relative = source.relative_to(BOOK)
-        if not (SITE / relative.with_suffix(".html")).is_file():
-            errors.add(f"{relative} 未生成网页，请在 book/_quarto.yml 的 chapters 中登记文章并重新构建")
+    paired_sources = articles(BOOK) | articles(BOOK / "zh")
+    paired_sources.update(Path(name) for name in ("index.qmd", "operations.qmd", "templates.qmd"))
+    for edition in (Path("."), Path("zh")):
+        for relative in paired_sources:
+            source = edition / relative
+            if not (BOOK / source).is_file():
+                errors.add(f"缺少对应语言的原稿 book/{source}，请在两种语言下使用相同的文件名")
+            elif not (SITE / source.with_suffix(".html")).is_file():
+                errors.add(f"book/{source} 未生成网页，请在 book/{edition / '_quarto.yml'} 的 chapters 中登记文章并重新构建")
 
     pages = sorted(SITE.rglob("*.html"))
     for page in pages:
         links = PageLinks()
         links.feed(page.read_text(encoding="utf-8"))
         links.close()
+        relative = page.relative_to(SITE)
+        if (BOOK / relative.with_suffix(".qmd")).is_file():
+            if relative.parts[0] == "zh":
+                language, other_language, counterpart = "zh-Hans", "en", SITE / relative.relative_to("zh")
+            else:
+                language, other_language, counterpart = "en", "zh-Hans", SITE / "zh" / relative
+            href = quote(Path(os.path.relpath(counterpart, start=page.parent)).as_posix())
+            if links.language != language or (other_language, href) not in links.translations:
+                errors.add(f"{relative} 应使用 {language} 并链接到同篇译文 {href}")
         for url in links.urls:
             problem = link_error(page, url)
             if problem:
@@ -67,7 +95,7 @@ def main():
 
     if errors:
         raise SystemExit("\n".join(sorted(errors)))
-    print(f"已检查 {len(pages)} 个网页及其站内文件链接。")
+    print(f"已检查 {len(pages)} 个网页、站内文件和中英译文链接。")
 
 
 if __name__ == "__main__":

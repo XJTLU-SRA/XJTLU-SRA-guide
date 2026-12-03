@@ -1,23 +1,23 @@
 ---
-title: "【会议纪要 · 本次讨论的议题】"
+title: "[Meeting minutes · Topic under discussion]"
 ---
 
-**会议日期**　【年、月、日】
+**Meeting date** [Day, month and year]
 
-**参与角色**　【与这项议题有关的角色】
+**Roles present** [Roles involved in this issue]
 
-## 这次会议要定什么
+## What do we need to decide?
 
-【用同学的原问题说明为什么要讨论、今天希望定下什么。可以链接到已公开的学生意见。】
+[Use the student's question to explain why the group is meeting and what it hopes to decide. Link to the public account if one is available.]
 
-## 讨论和决定
+## Discussion and decision
 
-【写下会上核实了什么、考虑了哪些做法、决定先做什么。仍有分歧的地方，写清还需要哪些信息。】
+[Record what the group confirmed, which options it considered and what it agreed to do first. If people still disagree, note which information would help them decide.]
 
-## 会后分工
+## Agreed actions
 
-| 经办角色 | 会后动作 | 下次带回什么 | 约定回看日期 |
+| Who | Agreed action | What to bring back | Check-in |
 | --- | --- | --- | --- |
-| 【角色】 | 【一件能动手做的事】 | 【用什么判断完成】 | 【日期】 |
+| [Role] | [One specific action] | [How the group will know it is complete] | [Date] |
 
-【写明由谁汇总进度、在哪里回看。公开进展后，可以在这里补上链接。】
+[Say who will bring the updates together and where to find them. Add a link here when the progress update is public.]

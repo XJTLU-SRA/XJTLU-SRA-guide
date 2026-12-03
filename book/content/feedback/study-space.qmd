@@ -1,26 +1,26 @@
 ---
-title: "学生意见示例 · 今晚可以去哪里自习？"
+title: "Student feedback example · Where can I study tonight?"
 ---
 
-以下是虚构的投稿，用来演示学生代表如何记录并核实一条意见。
+This fictional account shows how a student representative can record a concern and decide what to check.
 
-## 同学是怎么说的
+## What the student said
 
-> 周三晚上七点，我按走廊公告找了一间自习室，到门口才看到当晚有活动。公告上没有日期，我也没找到临时调整的信息。下次出发前，我能在哪里查到今晚可用的自习室？
+> At seven on Wednesday evening I went to a study room listed on the corridor notice. When I got there, a sign on the door said there was an event that evening. The corridor notice had no date, and I couldn't find anything about the change. Where can I check which rooms are open before I set out next time?
 
-## 代表怎样整理这条意见
+## What the representative records
 
-| 要记下什么 | 这条意见提供了什么 |
+| What to record | What we know from this account |
 | --- | --- |
-| 发生了什么 | 周三晚上，旧公告和门口的临时安排不一致。 |
-| 对同学有什么影响 | 同学白跑了一趟，还得重新找地方。 |
-| 同学想解决什么 | 出发前能查到当天安排，包括临时变化。 |
-| 哪些情况还要核实 | 公告适用于哪段时间？临时变化由谁更新、在哪里公布？ |
+| What happened? | On Wednesday evening the corridor notice and the sign on the door gave different information. |
+| How did it affect the student? | They made a wasted trip and had to find somewhere else to study. |
+| What would help? | Being able to check the day's arrangements, including last-minute changes, before leaving. |
+| What needs checking? | Which dates does the notice cover? Who posts changes, and where do they appear? |
 
-如果同学最初只说“自习室太难找”，代表可以追问一句：“那天你先在哪里查，到了现场又看到了什么？”有了这两个细节，就能判断下一步该核对哪份信息。这一次的经历能说明信息有出入，涉及多少房间还需要另行核实。
+If a student starts with “It's hard to find a study room,” try asking, “Where did you look first, and what did you see when you got there?” Those details tell you which notices to check. This account shows a mismatch for one visit. How many rooms are affected is still an open question.
 
-## 带到讨论会上的问题
+## What to take to the meeting
 
-把投稿压缩成一个能分工的问题：“我们怎样确认当天的开放安排，让同学出发前有地方可查？”公开记录保留经过和诉求，省去投稿人的姓名、学号和聊天截图。
+Frame a question the group can act on together. “How can we confirm where students can check today's room availability before setting out?” In the public record, describe the experience and what the student wants to change. Leave out their name, student ID and chat screenshots.
 
-接着看代表们如何分工核实，或用同样的格式整理一条新意见。[阅读这次讨论的会议纪要](../meetings/study-space.qmd) · [复制意见模板](../../templates.qmd#feedback)
+See how the representatives divide up the work, or use the same format for a new concern. [Read the meeting minutes](../meetings/study-space.qmd) · [Copy the feedback template](../../templates.qmd#feedback)

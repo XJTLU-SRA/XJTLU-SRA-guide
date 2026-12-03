@@ -1,2 +1,2 @@
-<!-- 本页读取运营手册原稿。请在 https://github.com/XJTLU-SRA/XJTLU-SRA-guide/edit/main/docs/operations.md 修改正文。 -->
+<!-- To update the handbook, edit https://github.com/XJTLU-SRA/XJTLU-SRA-guide/edit/main/docs/operations.md -->
 {{< include ../docs/operations.md >}}

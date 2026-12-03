@@ -1,10 +1,13 @@
 project:
   type: book
   output-dir: _book
+  post-render:
+    - uv run --no-project ../scripts/link_translation.py en
+    - quarto render zh --to html
 
 book:
-  title: "学生代表工作指南"
-  subtitle: "学生代表联合会 · Student Representatives’ Association"
+  title: "Student Representatives’ Guide"
+  subtitle: "XJTLU Student Representatives’ Association"
   site-url: https://xjtlu-sra.github.io/XJTLU-SRA-guide/
   repo-url: https://github.com/XJTLU-SRA/XJTLU-SRA-guide
   repo-branch: main
@@ -15,32 +18,34 @@ book:
   navbar:
     title: "XJTLU / SRA"
     right:
-      - text: 运营手册
+      - text: 简体中文
+        href: "#sra-translation"
+      - text: Editor handbook
         href: operations.qmd
-      - text: 指南纠错
-        href: https://github.com/XJTLU-SRA/XJTLU-SRA-guide/issues/new?template=guide-feedback.yml
+      - text: Suggest a correction
+        href: https://github.com/XJTLU-SRA/XJTLU-SRA-guide/issues/new?template=guide-feedback-en.yml
   sidebar:
-    title: 指南目录
+    title: Contents
     style: docked
     collapse-level: 2
   chapters:
     - index.qmd
-    - part: 收集意见
+    - part: Student feedback
       chapters:
         - content/feedback/study-space.qmd
-    - part: 会议纪要
+    - part: Meeting minutes
       chapters:
         - content/meetings/study-space.qmd
-    - part: 进度回访
+    - part: Progress updates
       chapters:
         - content/updates/study-space.qmd
-    - part: 编辑与交接
+    - part: Editing and handover
       chapters:
         - href: operations.qmd
-          text: SRA 指南运营手册
+          text: Editor handbook
         - templates.qmd
 
-lang: zh-Hans
+lang: en
 number-sections: false
 format:
   html:
@@ -49,5 +54,5 @@ format:
       dark: [darkly, assets/guide.scss]
     respect-user-color-scheme: true
     toc: true
-    toc-title: 本页内容
+    toc-title: On this page
     mainfont: 'Inter, "PingFang SC", "Microsoft YaHei", sans-serif'

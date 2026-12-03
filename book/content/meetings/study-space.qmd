@@ -1,24 +1,24 @@
 ---
-title: "会议纪要示例 · 谁来核实自习室开放信息？"
+title: "Meeting minutes example · Who will check room availability?"
 ---
 
-以下是一次虚构的议题讨论。时间、分工和决定均供练习使用。
+This fictional meeting follows up on the study room concern. The dates, assignments and decisions are part of the example.
 
-## 这次会议要定什么
+## What we need to decide
 
-**时间**为第 1 周周五，**参与角色**为学生代表、联络同学和记录同学。会前材料只有一条投稿，会上先读了同学是怎样从走廊公告找到教室门口的。[查看原始意见](../feedback/study-space.qmd)
+The group met on **Friday of Week 1**. A student representative, a liaison and a minute-taker attended. They had one student's account to work from and began by tracing the student's route from the corridor notice to the room. [Read the student's account](../feedback/study-space.qmd)
 
-**议题**是查清自习安排的发布位置，以及临时占用时的更新方式。
+They wanted to find out where room availability is published and how students can check for last-minute bookings.
 
-## 讨论和决定
+## Discussion and decision
 
-有同学提议直接整理一份可用房间清单。记录同学问：“如果明天临时换了教室，谁能及时改这份清单？”目前能确认的只有两处通知有出入，大家决定先核实信息来源，再考虑怎样向同学指路。
+Someone suggested making a list of available rooms. The minute-taker asked, “If a room changes tomorrow, who will update our list in time?” The group knew the two notices disagreed. They decided to verify the source of the information before telling students where to look.
 
-| 经办角色 | 会后动作 | 下次带回什么 | 约定回看时间 |
+| Who | Agreed action | What to bring back | Check-in |
 | --- | --- | --- | --- |
-| 学生代表 | 重走一次从走廊公告到自习室门口的路线 | 两处通知各自写了什么，能否看出适用日期 | 第 2 周周一 |
-| 联络同学 | 向场地管理方询问日常安排和临时变更分别在哪里公布 | 对方确认的查询方式，另列仍待答复的问题 | 第 2 周周二 |
+| Student representative | Retrace the route from the corridor notice to the study room door. | What each notice says and whether it gives dates. | Monday, Week 2 |
+| Liaison | Ask the team managing the rooms where it publishes the regular schedule and any changes. | The team's confirmed instructions and a list of questions still awaiting an answer. | Tuesday, Week 2 |
 
-记录同学把两项任务写在同一份纪要里。下次回看时，即使只完成第一项，也能向提出意见的同学交代查到了什么。
+The minute-taker recorded both actions here. At the next check-in, the group can tell the student what they have learned even if only the first action is complete.
 
-会后公开说明可以这样写。准备记录另一场讨论时，也可以取用空白纪要。[阅读这项议题的进展回访](../updates/study-space.qmd) · [复制纪要模板](../../templates.qmd#meeting)
+Read the update the group shared after the meeting, or start a record for your next discussion. [Read the progress update](../updates/study-space.qmd) · [Copy the minutes template](../../templates.qmd#meeting)

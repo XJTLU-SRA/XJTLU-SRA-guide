@@ -1,19 +1,19 @@
 ---
-title: "【进展回访 · 同学关心的问题】"
+title: "[Progress update · The question students are asking]"
 ---
 
-**更新日期**　【年、月、日】
+**Update date** [Day, month and year]
 
-**目前状态**　【例如：正在核实、等待答复、已完成】
+**Current status** [For example, checking details, awaiting a reply or complete]
 
-## 同学原先问了什么
+## What did students ask?
 
-【用一两句话回顾原问题。已有公开的投稿或纪要时，补上链接。】
+[Summarise the original question in one or two sentences. Link to any public feedback or minutes.]
 
-## 已经查到什么
+## What have we confirmed?
 
-【写下完成的动作和得到的结果。步骤已经核实的，告诉读者从哪里进入、适用于什么情况、最近何时确认。】
+[Describe the steps taken and what they showed. If you have confirmed instructions for students, explain where to start, when the instructions apply and when they were last checked.]
 
-## 下一步怎么跟进
+## What happens next?
 
-【还有待办事项时，写下仍缺的信息、负责角色和下次回看日期。已解决时，写明完成日期以及同学如何确认结果。】
+[For an open issue, record what you still need, who will follow up and the next check-in date. For a resolved issue, give the completion date and explain how students can check the outcome.]

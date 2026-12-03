@@ -1,0 +1,27 @@
+# 空白模板
+
+选一份模板，点文字框右上角的复制按钮，把整段内容粘贴到新文章。将【】里的提示换成本次记录，保留标题上下的两行 `---`。新建文件和登记目录的操作见[运营手册](operations.qmd)。
+
+## 收集意见 {#feedback}
+
+写之前可以先读同学的原话和代表的追问。[看学生意见示例](content/feedback/study-space.qmd)
+
+```markdown
+{{< include ../../templates/zh/feedback.qmd >}}
+```
+
+## 会议纪要 {#meeting}
+
+把会上定下的任务、经办角色和回看时间放在一起。[看会议纪要示例](content/meetings/study-space.qmd)
+
+```markdown
+{{< include ../../templates/zh/meeting.qmd >}}
+```
+
+## 进度回访 {#update}
+
+分别说明已经核实的情况和还在等待的答复。[看进度回访示例](content/updates/study-space.qmd)
+
+```markdown
+{{< include ../../templates/zh/update.qmd >}}
+```

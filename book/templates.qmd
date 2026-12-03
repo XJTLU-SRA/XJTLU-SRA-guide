@@ -1,26 +1,26 @@
-# 空白模板
+# Blank templates
 
-选一份模板，点文字框右上角的复制按钮，把整段内容粘贴到新文章。将【】里的提示换成本次记录，保留标题上下的两行 `---`。新建文件和登记目录的操作见[运营手册](operations.qmd)。
+Choose a template, click the copy button in the upper-right corner of its text box and paste it into your new article. Replace each prompt in square brackets with your details. Keep both lines of `---` around the title. For help creating the file and adding it to the contents, see the [editors' handbook](operations.qmd).
 
-## 收集意见 {#feedback}
+## Student feedback {#feedback}
 
-写之前可以先读同学的原话和代表的追问。[看学生意见示例](content/feedback/study-space.qmd)
+Read the student's account and the representative's follow-up question before drafting your own. [Read the feedback example](content/feedback/study-space.qmd)
 
 ```markdown
 {{< include ../templates/feedback.qmd >}}
 ```
 
-## 会议纪要 {#meeting}
+## Meeting minutes {#meeting}
 
-把会上定下的任务、经办角色和回看时间放在一起。[看会议纪要示例](content/meetings/study-space.qmd)
+Record each agreed action alongside the person or role responsible and the date they will report back. [Read the minutes](content/meetings/study-space.qmd)
 
 ```markdown
 {{< include ../templates/meeting.qmd >}}
 ```
 
-## 进度回访 {#update}
+## Progress update {#update}
 
-分别说明已经核实的情况和还在等待的答复。[看进度回访示例](content/updates/study-space.qmd)
+Tell students what you have confirmed and which answers you are still waiting for. [Read the progress update](content/updates/study-space.qmd)
 
 ```markdown
 {{< include ../templates/update.qmd >}}

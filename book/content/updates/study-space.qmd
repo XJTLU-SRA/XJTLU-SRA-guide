@@ -1,23 +1,23 @@
 ---
-title: "进展回访示例 · 自习室的信息查到了吗？"
+title: "Progress update example · What have we learned about the study room?"
 ---
 
-以下是给同学们看的虚构回访，用来练习写一则尚有待办事项的进度更新。
+This fictional update shows how to report back to students while work is still in progress.
 
-**第 2 周周二更新 · 仍在核实**
+**Tuesday, Week 2 · Still checking**
 
-上周有同学反映，按走廊公告找自习室，到门口才发现当晚有活动。大家最关心的是，出发前能在哪里查到当天安排。[回看同学提出的问题](../feedback/study-space.qmd)
+Last week a student followed a corridor notice to a study room, only to find an event booked for that evening. They wanted to know where to check the day's arrangements before setting out. [Read the original question](../feedback/study-space.qmd)
 
-## 我们已经查到什么
+## What we have confirmed
 
-学生代表周一重新走了一遍当时的路线。走廊的公告列了房间，没写适用日期。门口的活动通知只涉及那一晚。单看其中任何一张，都无法判断别的晚上是否可以使用那间教室。
+On Monday the student representative retraced the route. The corridor notice listed rooms without saying which dates it covered. The event notice on the door applied only to that evening. Neither notice tells us whether the room is available on other evenings.
 
-## 还差哪一步
+## What we are still checking
 
-联络同学已就两个问题向场地管理方询问：“平时在哪里查开放安排？当天临时变更时也会在那里更新吗？”截至本次回访，查询方式仍待确认。
+Our liaison asked the team managing the rooms two questions. “Where can students check the regular schedule? Will last-minute changes appear in the same place?” We are waiting for the team to confirm where to look.
 
-## 下一次什么时候回来看
+## When we will check back
 
-记录同学会在第 2 周周五回看这项议题。有答复时，在本页补上经确认的查询步骤和适用范围。届时仍在等待，就留下本次联系的结果和下一次回看时间。
+The minute-taker will review the issue on Friday of Week 2. If a reply has arrived, we will add the confirmed steps here and explain which rooms and dates they cover. If we are still waiting, we will record the outcome of our follow-up and the next check-in date.
 
-如果要接手跟进，可从上次纪要找到两项任务及对应角色，再用回访模板记下最新情况。[查看会议分工](../meetings/study-space.qmd) · [复制回访模板](../../templates.qmd#update)
+If you are taking over, the minutes list both tasks and who agreed to do each one. Use the update template to record what happens next. [See the meeting actions](../meetings/study-space.qmd) · [Copy the update template](../../templates.qmd#update)

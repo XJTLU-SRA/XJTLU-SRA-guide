@@ -1,77 +1,77 @@
-# SRA 指南运营手册
+# Editor handbook
 
-接手后，可以先和上一届同学用浏览器一起改一句话。登录自己的 GitHub 账号，打开协会仓库，就能从原稿开始编辑、校对、发布。[打开 SRA 指南仓库](https://github.com/XJTLU-SRA/XJTLU-SRA-guide)
+You can edit, preview and publish the guide in a browser. Sign in to GitHub with your own account and open the SRA repository. The site opens in English. The language link takes you to the same page in the other language. [Open the SRA guide repository](https://github.com/XJTLU-SRA/XJTLU-SRA-guide)
 
-## 第一次练习，一起改一句话
+## First edit with an outgoing editor
 
-1. 在仓库点 **Code**，打开左上显示 `main` 的分支菜单。`main` 保存发布用的原稿。输入一个新的草稿名，如 `edit/first-update`，点 **Create branch**。此后的编辑都在这份草稿（分支）上进行。看不到创建选项时，请仓库管理员给你的账号开通写入权限。
-2. 确认分支菜单显示草稿名，依次打开 `book → content → updates → study-space.qmd`。点文件右上角的铅笔 **Edit this file**，在文末另起一段写「我已找到进度回访页。」保留原有示例标记。
-3. 点 **Commit changes…**，在说明栏写「练习修改进度回访页」，选择保存到当前草稿分支，再点 **Commit changes**。这一步只保存草稿。
-4. 返回 **Code** 点 **Compare & pull request**。如果没看到提示，点 **Pull requests → New pull request**。确认左侧 **base** 是 `main`，右侧 **compare** 是你的草稿，填入标题并点 **Create pull request**。这张修改单（简称 PR）会把草稿里的所有修改放在一起。
-5. 在 **Files changed** 查看新增的绿色文字，再按下方「预览和发布」看网页效果。练习到这里就完成了，回到 PR 的 **Conversation** 点 **Close pull request**，正式网站会保留原文。
+1. In **Code**, open the branch menu at the top left. It shows `main`, the version used for publication. Type a name for a working copy, such as `edit/first-update`, and select **Create branch**. If that option is missing, ask a repository administrator for write access.
+2. Check that the menu shows your new branch. Open `book → content → updates → study-space.qmd`. Click the pencil (**Edit this file**) and add a line at the end saying “I found the progress update.” Keep the note identifying the example as fictional.
+3. Click **Commit changes…**, enter a short description and save to your current branch. In the Chinese version at `book/zh/content/updates/study-space.qmd`, add “我已找到进度回访页。” Save it to the same branch. Both edits are now in your working copy.
+4. Return to **Code** and select **Compare & pull request**. You can also use **Pull requests → New pull request**. Set **base** to `main` and **compare** to your branch. Enter a title and select **Create pull request**. A pull request (PR) brings the changes together for review.
+5. Open **Files changed** and look for both additions in green. Follow “Preview and publish” below to see them on the two pages. To finish this practice run, return to **Conversation** and click **Close pull request**. The exercise stays off the live site.
 
-## 日常改哪里
+## Where to edit
 
-| 想做什么 | 打开的文件 |
+English pages live in `book/` and their Chinese counterparts in `book/zh/`. Keep the same filename and path below those folders so the language switch opens the matching article. For a change of fact, update both versions in the same PR. A language-specific spelling correction can be made in that language alone.
+
+| What you want to change | English files |
 | --- | --- |
-| 改首页介绍或首页上的入口 | [首页原稿](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/index.qmd) |
-| 写清同学遇到的具体问题 | [收集意见示例](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/feedback/study-space.qmd) · [空白模板](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/feedback.qmd) |
-| 记录议题、讨论结果和待办 | [会议纪要示例](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/meetings/study-space.qmd) · [空白模板](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/meeting.qmd) |
-| 告诉同学事情进展到哪一步 | [进度回访示例](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/updates/study-space.qmd) · [空白模板](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/update.qmd) |
-| 新增目录条目或调整顺序 | [网站目录配置](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/_quarto.yml) |
-| 修订这份手册 | [运营手册原稿](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/docs/operations.md) |
+| The introduction or links on the home page | [Home page](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/index.qmd) |
+| A student's account of a problem | [Feedback example](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/feedback/study-space.qmd) · [Blank template](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/feedback.qmd) |
+| A discussion, decisions and follow-up tasks | [Meeting example](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/meetings/study-space.qmd) · [Blank template](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/meeting.qmd) |
+| An update for the students who raised a concern | [Progress example](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/content/updates/study-space.qmd) · [Blank template](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/templates/update.qmd) |
+| The order of the sidebar or a new entry | [English contents](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/_quarto.yml) · [Chinese contents](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/book/zh/_quarto.yml) |
+| These instructions for future editors | [English handbook](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/docs/operations.md) · [Chinese handbook](https://github.com/XJTLU-SRA/XJTLU-SRA-guide/blob/main/docs/zh/operations.md) |
 
-同学想知道今晚能去哪里自习。对照三篇示例，可以看见同一件事在收集意见、开会和回访时分别怎么写。编辑已有文章时沿用原文件名和目录，这样其他页面保存的链接还能继续使用。日常只需改原稿，GitHub 会生成网页。
+The three examples follow the same student's question about a study room. Read them in sequence to see how a first-hand account becomes a meeting record and then a progress update. When revising an existing article, keep its filename and folder so readers' links continue to work. You only need to edit the source files. GitHub generates the finished pages.
 
-## 新发一篇会议纪要
+## Publish meeting minutes in both languages
 
-1. 按上面的练习从 `main` 建一条草稿分支，例如 `edit/meeting-noticeboard`。在 `templates/meeting.qmd` 点 **Code** 看原文，点文件右上方的复制按钮（**Copy raw file**），或点 **Raw** 后复制全文。
-2. 回到草稿分支的 `book/content/meetings/`，点 **Add file → Create new file**。在文件名栏输入 `noticeboard.qmd`，粘贴模板。把 `title` 后引号内的提示换成标题，如「公告栏信息更新讨论纪要」，保留上下两行 `---`，把正文中的【提示】换成这次会议经核实的内容。文件名用简短英文、小写和连字符，方便其他同学输入。点 **Commit changes** 保存到当前草稿分支。
-3. 仍在这条分支，打开 `book/_quarto.yml` 点铅笔，找到「会议纪要」。在已有文章下面复制它的一行，只把文件名改成 `noticeboard.qmd`。改完后的这一小段应类似下面的例子。每个 `-` 前的空格与上一条对齐。路径从 `content/` 写起，保留其余栏目和条目。
+1. Start a branch from `main`, for example `edit/meeting-noticeboard`. Open `templates/meeting.qmd`, choose **Code** to see the source, then **Copy raw file** or **Raw** to copy the full text. The Chinese version is under `templates/zh/meeting.qmd`.
+2. On your branch, open `book/content/meetings/` and choose **Add file → Create new file**. Name the file `noticeboard.qmd` and paste the English template. Give it a title such as “Noticeboard meeting minutes”. Keep the two lines of `---` around the title settings and replace the prompts with the verified record. Save to your branch. Repeat in `book/zh/content/meetings/` using the Chinese template, the same filename and a Chinese title such as “公告栏讨论纪要”. Short lowercase filenames with hyphens are easy for the next editor to type.
+3. On the same branch, edit `book/_quarto.yml`. Find **Meeting minutes** and add the new filename immediately below the existing example. Make the same addition under **会议纪要** in `book/zh/_quarto.yml`. In both files, line up the dashes with the existing entry and use the path starting with `content/`. These are the two article entries you should see in that group after the edit.
 
    ```yaml
-       - part: 会议纪要
-         chapters:
            - content/meetings/study-space.qmd
            - content/meetings/noticeboard.qmd
    ```
 
-4. 保存目录到同一条分支。如果首页也需要推荐这篇文章，在 `book/index.qmd` 加上 `[公告栏讨论纪要](content/meetings/noticeboard.qmd)`。首页推荐按需要添加，侧栏目录由上一步生成。
-5. 为这条分支开一个 PR，在 **Files changed** 中核对新文章和目录文件都在里面。已经开过 PR 的分支可以接着改，保存后修改会自动出现在原 PR。
+4. If the article should also appear on the home page, add `[Noticeboard meeting minutes](content/meetings/noticeboard.qmd)` to `book/index.qmd`. Add the same link with Chinese text to `book/zh/index.qmd`. The entries in step 3 provide the sidebar links in either case.
+5. Open a PR. In **Files changed**, check for both articles and both contents files. Edits saved to this branch will appear in the same PR. Check that the dates, decisions, responsibilities and next review match across languages.
 
-用空行给正文分段，`## 讨论结果` 是小标题，`- 场地组核对开放时间` 是列表项。站内链接写成 `[可读的标题](相对路径.qmd)`，例如从一篇纪要链接回对应的意见页可写 `[最初的意见](../feedback/study-space.qmd)`。从首页和从纪要出发时，链接路径会不同。
+Use a blank line for a new paragraph, `## Decisions` for a heading and `- Check the opening hours` for a list item. For a link within the same edition, use a readable label and a path from the current article. For example, a meeting record can link to the original report with `[Read the student’s feedback](../feedback/study-space.qmd)`.
 
-## 预览和发布
+## Preview and publish
 
-1. 打开 PR，点 **Files changed** 逐页读改动。作者核对会议结论、日期和状态，最好让了解该议题的同学再看一遍。标题和正文中的「示例」应当与内容性质一致。真实个案先在协会认可的私下渠道处理，进入仓库的只用获准公开的摘要。姓名、学号、聊天截图和原始表单也应从草稿、Issue 及 PR 说明中去除。
-2. 在 PR 底部查看 **检查与构建**。黄点表示等待或正在运行，绿勾表示生成成功。要看网页效果，在仓库的 **Actions → 指南网站** 点开与该 PR 和最新修改对应的运行，找到页面底部的 **Artifacts → site-preview** 下载预览压缩包（保留 7 天）。解压整个文件夹，再打开其中的 `index.html`。点目录进入刚改的文章，确认标题、正文和站内链接。离线预览用来看排版，搜索请到发布后的网站测试。下载附件需要登录 GitHub。[GitHub 附件下载说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)
-3. 要发布时回到 PR，等检查通过，点 **Merge pull request**（也可能显示 **Squash and merge**），再点确认。合并后打开 **Actions → 指南网站**，找到这次 **main** 的运行。等 **发布到 Pages** 出现绿勾，点发布结果里的网址，或去 **Settings → Pages → Visit site**。
-4. 在正式站从首页点进对应栏目，确认新标题能打开，刷新后仍能看到最新文字，再从手机菜单试一次。把文章网址发给需要跟进的同学。若只是练习，在合并前关闭 PR 即可。
+1. In **Files changed**, check the date, status and decisions against the meeting record. Ask someone familiar with the issue to read both versions. Keep fictional examples clearly labelled. Handle real cases through the association's agreed private channels and use an approved public summary in the guide. Leave out names, student numbers, chat screenshots and raw forms from drafts, issues and PR descriptions.
+2. At the bottom of the PR, find the check named **检查与构建** (check and build). Yellow means queued or running. A green tick means the build succeeded. Sign in and open **Actions → 指南网站** (guide website), select the run for your PR's latest change and download **Artifacts → site-preview**. The download is available for seven days. Extract the whole folder, then open `index.html`. Open your article and use the language switch in both directions to check the copy, layout and links. Test search on the published site. [GitHub’s guide to downloading artifacts](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)
+3. To publish, return to the PR once the checks have passed. Choose **Merge pull request** (or **Squash and merge**) and confirm. Under **Actions → 指南网站**, open the resulting `main` run. After **发布到 Pages** (deploy to Pages) shows a green tick, open the deployment link or use **Settings → Pages → Visit site**.
+4. Start at the live home page, find the article, switch languages and refresh to check the published text. Try the menu on a phone as well. Share the page address with the students following the issue. For a practice PR, close it before merging.
 
-## 第一次开站（仓库管理员）
+## First-time Pages setup
 
-1. 项目和工作流文件进入组织仓库的 `main` 后，在仓库的 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。如果 **Actions** 页提示工作流未启用，请管理员检查仓库和组织的 Actions 设置。[GitHub Pages 发布来源说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-2. 点 **Actions → 指南网站 → Run workflow**，在分支菜单选 **main**，再点 **Run workflow**。等 **发布到 Pages** 成功，在 **Settings → Pages → Visit site** 找到实际网址。交接时把这个网址和仓库地址分别记下。[GitHub 手动运行说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+1. Once the project and its workflow are on the repository's `main` branch, a repository administrator can go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. If the **Actions** tab says workflows are disabled, check the repository and organisation settings. [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. Select **Actions → 指南网站 → Run workflow**, choose **main** and click **Run workflow**. When **发布到 Pages** succeeds, open **Settings → Pages → Visit site**. Keep both the live URL and the repository URL for the handover. [GitHub’s guide to running a workflow manually](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
 
-## 收到读者纠错
+## Respond to a reader's correction
 
-读者登录后，可以在仓库打开 **Issues → New issue → 指南纠错或补充**，填写页面和建议。编辑核实信息后按上面的步骤修订原稿，在 PR 说明中写上 `Closes #12`（把 12 换成实际的 Issue 编号）。PR 合并到 `main` 后，GitHub 会关闭这条建议。核对正式站后，可在原 Issue 回复修订后的文章链接，让读者查到结果。
+Signed-in readers can go to **Issues → New issue → Suggest a guide correction** and enter the page and proposed change. Verify the suggestion, update the relevant pages and write `Closes #12` in the PR description, substituting the actual issue number. GitHub closes the issue when the PR merges into `main`. Once the revised page is live, reply to the issue with its link.
 
-## 出错时从这里找
+## If something goes wrong
 
-| 看到什么 | 接下来怎么做 |
+| What you see | What to do |
 | --- | --- |
-| PR 检查出现红叉 | 点失败检查的 **Details**，展开第一个红色步骤。提示找不到文件时，逐字核对链接、`.qmd` 后缀及大小写。提示 YAML 或 indentation 时，核对新目录行的空格。改同一条分支并保存，检查会重新运行。求助时附 PR 链接和报错行。 |
-| 新页面不在侧栏，或网页仍是旧版 | 在 **Files changed** 核对目录和文章是否一起提交，确认 PR 显示 **Merged**。再看与本次合并对应的 `main` 运行是否发布成功，从其网址打开并刷新。 |
-| 构建成功，发布报错 | 请管理员核对 Pages 的 **Source**，点击失败的发布步骤查看原因。修复设置后可在该次运行右上角点 **Re-run jobs** 重试。 |
-| 一个错字已经上线 | 从最新的 `main` 新建分支改正，走同一套预览、合并、上线核对流程。 |
-| 整次改动都需要撤回 | 打开已合并的原 PR，在 **Conversation** 底部点 **Revert**，创建并检查 GitHub 生成的撤回 PR，合并后等发布成功。遇到冲突或缺少按钮时，用新的分支手动改回相关内容，再通过 PR 发布。[GitHub 撤回说明](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request) |
+| A red cross on the PR | Open **Details** and expand the first failed step. For a missing file, check the spelling, case, `.qmd` suffix and folder in each language. For a YAML or indentation error, line up the new entry with the existing one. Save to the same branch to rerun the check. If you ask for help, share the PR link and the error line. |
+| An article is missing from the sidebar, or readers see old text | In **Files changed**, check that the articles and contents files were saved together. Confirm that the PR is marked **Merged** and the matching `main` deployment succeeded. Open its URL and refresh. |
+| The build passes but deployment fails | Ask the administrator to check the Pages **Source** setting and read the failed deployment step. Once the setting is fixed, **Re-run jobs** retries the workflow. |
+| A typo is already live | Start from the latest `main`, fix the text on a branch, then preview, merge and check the live page. |
+| The whole change needs to be undone | Open the merged PR. Under **Conversation**, choose **Revert**, create the proposed reversal PR and check its changes. Merge it and wait for deployment. If a conflict occurs or the button is missing, restore the affected text on a new branch and publish through a PR. [GitHub’s guide to reverting a PR](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request) |
 
-如果发现个人资料已提交，尽快私下通知仓库管理员，告诉对方文件路径和相关提交，避免转发原文。撤回网页后，管理员还需检查提交历史、预览附件和讨论中的副本。
+If personal information has been committed, privately give the repository administrator the file path and commit details. Avoid forwarding the original material. After correcting the page, the administrator should also check the history, preview downloads and discussions for copies.
 
-## 换届当天一起做
+## Handover day
 
-- [ ] 新同学用自己的账号进入组织仓库，能创建草稿分支、打开 PR 和查看 Actions。接任管理员能打开 **Settings → Pages**。
-- [ ] 一起完成开头的练习并关闭练习 PR。索取仓库、正式网站及最近一次成功发布的链接。
-- [ ] 对照现有条目交接待跟进议题，逐项记下「当前状态、负责角色、下一次核对日期、对应页面」。实际对接人的联系方式保存在协会内部通讯录。
-- [ ] 清点演示页、过期通知、待审 PR 和读者纠错，明确下一次由谁回看。确认新同学可独立操作后，管理员按本届分工更新成员权限。
+- [ ] The incoming editor can create a branch, open a PR and view Actions using their own account. The incoming administrator can open **Settings → Pages**.
+- [ ] Complete the practice edit together, inspect both editions and close the practice PR. Pass on the links to the repository, the live site and the most recent successful deployment.
+- [ ] For each open concern, record its current status, responsible role, next review date and article link. Keep personal contact details in the association's internal directory.
+- [ ] Review example pages, outdated notices, open PRs and reader suggestions. Agree who will check each item next. Once the incoming team can operate the site, the administrator can update access to reflect the new roles.

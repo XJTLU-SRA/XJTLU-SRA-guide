@@ -1,0 +1,21 @@
+name: Suggest a guide correction
+description: Suggest an edit to an existing page or propose a new article.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for feedback that can be discussed publicly. Other readers can see your submission. Please leave out names, student ID numbers, contact details and details of private cases.
+  - type: input
+    id: page
+    attributes:
+      label: Which page would you like to change?
+      description: Paste the page link or give its title and language. For a new article, suggest a title.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you change?
+      description: Describe the change and suggest wording. You can include a link to a public source.
+    validations:
+      required: true
