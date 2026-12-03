@@ -1,0 +1,21 @@
+name: 指南纠错或补充
+description: 告诉编辑哪一页需要修订，或建议新增一篇文章。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里收集可以公开讨论的指南内容建议。其他读者可以看到你填写的文字，请省略姓名、学号、联系方式和私人求助细节。
+  - type: input
+    id: page
+    attributes:
+      label: 哪一页需要修改？
+      description: 粘贴页面链接或填写文章标题。如果是新文章，请写拟定标题。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你建议怎样写？
+      description: 写下需要改动的地方和你建议的文字。如果有公开来源，也可以附上链接。
+    validations:
+      required: true
